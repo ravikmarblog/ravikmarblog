@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ravi Kumar
 
-<!--
-**ravikmarblog/ravikmarblog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Blog and article writer creating clear, useful content on health, business and legal topics.
 
-Here are some ideas to get you started:
+## What I write about
+- Surrogacy and fertility
+- GST and business registration
+- Legal awareness
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+Blog posts, articles, website content and SEO writing.
+
+## Website
+[VinsFertility](https://www.vinsfertility.in/)
+## Featured Guides
+- [Surrogacy cost in India](https://www.vinsfertility.in/blog/surrogacy/surrogacy-cost-india): main expenses and legal rules
+- [Surrogacy cost in Delhi](https://www.vinsfertility.in/surrogacy-cost-in-delhi/): planning a budget in Delhi
+- [Surrogacy cost in Mumbai](https://www.vinsfertility.in/surrogacy-cost-in-mumbai/): what affects the estimate
